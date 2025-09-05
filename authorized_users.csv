@@ -1,0 +1,4 @@
+enroll_no,password,account_status,security_question,security_answer,deletion_date
+admin,admin123,yes,What is your favorite color?,blue,
+22CS002490,Manu123,no,What city were you born in?,udaipur,
+22CS002515,mans,no,What city were you born in?,udaipur,
